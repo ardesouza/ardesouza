@@ -48,7 +48,7 @@ Também venho ampliando meus conhecimentos em Engenharia de Dados, Python, Machi
 - Gestão de Projetos em TI — UniCV (2020).
 - Web Design Responsivo — Alura (2017).
 - Lógica de Programação — Softblue (2017).
-- Desenvolvimento de Aplicativos Móveis com Integração API REST — Benner (2016).
+- Desenvolvimento de Aplicativos Mobile com Integração API REST — Benner (2016).
 - Redes de Computadores — Sergio Yamada Computação (2014).
 - Análise e Melhoramento de Processos — Pentágono Consultoria Empresarial (2002).
 
