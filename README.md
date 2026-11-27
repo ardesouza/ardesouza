@@ -54,9 +54,9 @@ Também venho ampliando meus conhecimentos em Engenharia de Dados, Python, Machi
 
 ## 🚀 **Projetos e Portfólio Técnico**
 
-Desenvolvimento de projetos e soluções práticas envolvendo sistemas corporativos, análise de dados, integrações, automação de processos e desenvolvimento web.
+Meus projetos refletem minha experiência e evolução na área de tecnologia, com soluções voltadas à otimização de processos, análise de dados, integração de sistemas e desenvolvimento de aplicações.
 
-Meu portfólio reúne aplicações e experiências que demonstram conhecimentos em SQL, sistemas ERP, Power BI, desenvolvimento web, integração de APIs, Python e inteligência artificial.
+Os trabalhos envolvem tecnologias como SQL, sistemas RM, Power BI, Python, integrações de APIs, desenvolvimento web, inteligência artificial e automação, demonstrando diferentes formas de aplicar a tecnologia na resolução de problemas e na geração de valor para os negócios.
 
 **Confira os projetos, detalhes técnicos e aplicações práticas no meu portfólio:**
 
