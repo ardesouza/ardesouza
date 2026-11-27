@@ -1,6 +1,6 @@
 <img width=100% src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=Aleksandro%20Rodrigues&desc=Full%20System%20Analyst%20|%20Especialista%20em%20Gestão%20de%20Sistemas%20TOTVS%20RM&descSize=-5&descAlign=44&descAlignY=51&animation=twinkling&reversal=false&section=header&textBg=false&fontAlign=50&fontAlignY=37"/>
 
-## Bem-vindo ao meu GitHub! <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Call%20Me%20Hand%20Medium-Light%20Skin%20Tone.png" alt="Call Me Hand Medium-Light Skin Tone" width="25" height="25" /> <br>
+## **Bem-vindo ao meu GitHub!** <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Call%20Me%20Hand%20Medium-Light%20Skin%20Tone.png" alt="Call Me Hand Medium-Light Skin Tone" width="25" height="25" /> <br>
 
 <div left="center">
     <a href="https://www.linkedin.com/in/aleksandro-rodrigues-796781120/" target="_blank"><img title="Linkedin" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" style="vertical-align: middle; margin-left: 10px;"/></a>
@@ -11,11 +11,53 @@
 
 ## Sobre mim <img src="https://github.com/Tarikul-Islam-Anik/tarikul-islam-anik/blob/main/assets/images/Nerd%20Face.png?raw=true" wigth="25" height="25">
 
-Formado em Análise e Desenvolvimento de Sistemas, com sólida experiência no cargo de Analista de Sistema com mais de 6 anos de experiência. Com foco na otimização de processos e na entrega de soluções eficientes. Minha expertise abrange:
+Com mais de 8 anos de experiência em Tecnologia da Informação, atuo como Analista de Sistemas, conectando tecnologia, processos e necessidades do negócio. Minha trajetória é marcada pela atuação com sistemas ERP, especialmente TOTVS RM, análise de processos empresariais e busca contínua por soluções que promovam eficiência operacional, confiabilidade e melhoria contínua.
 
-Configuração, customização de módulos e manutenção de rotinas no sistema; Realização de testes para validação de funcionalidades e identificação/correção de falhas; Integração e automação de workflows entre sistemas corporativos; Treinamentos e suporte a usuários para garantir a máxima eficiência operacional;
+Minha atuação é centrada na análise, sustentação e evolução de sistemas corporativos, com foco na identificação de problemas, otimização de rotinas e integração de sistemas. Utilizo conhecimentos em SQL Server, Power BI e ferramentas de análise de dados para transformar informações em soluções que apoiem a tomada de decisão e contribuam para melhores resultados.
 
-Combinando habilidades técnicas em processos e conhecimento avançado em regras de negócio, busco agregar valor por meio da análise estratégica e melhoria contínua das operações organizacionais.
+Também venho ampliando meus conhecimentos em Engenharia de Dados, Python, Machine Learning e Computação em Nuvem (AWS), explorando aplicações de automação, integração de APIs e processos ETL. Meu objetivo é unir experiência prática em sistemas empresariais a novas tecnologias, desenvolvendo soluções que simplifiquem processos, reduzam retrabalho e gerem valor para as organizações.
+
+## 🛠️ Stack Técnico
+
+- **Sistemas ERP:** TOTVS RM, parametrização, sustentação, análise funcional, regras de negócio e evolução de sistemas corporativos.
+- **Banco de Dados:** SQL Server, consultas SQL, joins, subqueries, extração, tratamento e análise de dados.
+- **Business Intelligence:** Power BI, modelagem de dados, relatórios, indicadores e visualização de informações.
+- **Integrações & APIs:** Integração entre sistemas, comunicação automatizada e troca de informações.
+- **Automação & Dados:** Python, processos ETL, análise de dados e aplicações de inteligência artificial.
+- **Desenvolvimento Web:** HTML, CSS, JavaScript, WordPress e desenvolvimento de páginas responsivas.
+- **Ferramentas & Versionamento:** Git, GitHub, RM Reports e Cubos.
+- **Gestão & Processos:** Análise de requisitos, mapeamento de processos, testes funcionais, documentação e melhoria contínua.
+
+## 🎓 **Formação Acadêmica**
+
+- **Graduação em Análise e Desenvolvimento de Sistemas.**
+- **MBA em Gestão de Projetos.**
+- **MBA em Gestão de Pessoas.**
+
+## 📚 **Cursos de Aperfeiçoamento**
+
+- **TOTVS – Fundamentos de Engenharia de Dados e Machine Learning:** DIO | 61 horas | 2026.
+- **Heineken – Inteligência Artificial Aplicada a Dados com Copilot:** DIO | 64 horas | 2025.
+- **Formação Power BI Analyst:** DIO | 60 horas | 2024.
+- **Formação Scrum Master Certification:** DIO | 22 horas | 2024.
+- **Fundamentos de Inteligência Artificial:** DIO | 10 horas | 2024.
+- **Comunicação e Oratória:** Conquer Business School | 10 horas | 2023.
+- **Evento 1º GP Conf – Roadmap: Gestão de Projetos em TI:** UniCV | 8 horas | 2020.
+- **Web Design Responsivo:** Alura | 2017.
+- **Lógica de Programação:** Softblue | 2017.
+- **Desenvolvimento de Aplicativos Móveis com Integração API REST:** Benner | 16 horas | 2016.
+- **Redes de Computadores:** Sergio Yamada Computação | 2014.
+- **Sensibilização para Análise e Melhoramento de Processos:** Pentágono Consultoria Empresarial | 2002.
+
+## 🚀 **Projetos e Portfólio Técnico**
+
+Desenvolvimento de projetos e soluções práticas envolvendo sistemas corporativos, análise de dados, integrações, automação de processos e desenvolvimento web.
+
+Meu portfólio reúne aplicações e experiências que demonstram conhecimentos em SQL, sistemas ERP, Power BI, desenvolvimento web, integração de APIs, Python e inteligência artificial.
+
+**Confira os projetos, detalhes técnicos e aplicações práticas no meu portfólio:**
+
+[Conheça meus projetos](https://ardesouza.github.io/aleksandrorodrigues/#projetos)
 
 ---
 
