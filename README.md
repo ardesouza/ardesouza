@@ -30,9 +30,9 @@ Também venho ampliando meus conhecimentos em Engenharia de Dados, Python, Machi
 
 ## 🎓 **Formação Acadêmica**
 
-- **Graduação em Análise e Desenvolvimento de Sistemas.**
-- **MBA em Gestão de Projetos.**
-- **MBA em Gestão de Pessoas.**
+- **MBA em Gestão de Projetos** — UNIFAMMA | Pós-graduação Lato Sensu | 420 horas | 2025.
+- **MBA em Gestão de Pessoas** — UNIFAMMA | Pós-graduação Lato Sensu | 420 horas | 2025.
+- **Tecnologia em Análise e Desenvolvimento de Sistemas** — UniFCV | Graduação | 2.210 horas | 2015–2018.
 
 ## 📚 **Cursos de Aperfeiçoamento**
 
@@ -41,13 +41,16 @@ Também venho ampliando meus conhecimentos em Engenharia de Dados, Python, Machi
 - **Formação Power BI Analyst:** DIO | 60 horas | 2024.
 - **Formação Scrum Master Certification:** DIO | 22 horas | 2024.
 - **Fundamentos de Inteligência Artificial:** DIO | 10 horas | 2024.
-- **Comunicação e Oratória:** Conquer Business School | 10 horas | 2023.
-- **Evento 1º GP Conf – Roadmap: Gestão de Projetos em TI:** UniCV | 8 horas | 2020.
-- **Web Design Responsivo:** Alura | 2017.
-- **Lógica de Programação:** Softblue | 2017.
-- **Desenvolvimento de Aplicativos Móveis com Integração API REST:** Benner | 16 horas | 2016.
-- **Redes de Computadores:** Sergio Yamada Computação | 2014.
-- **Sensibilização para Análise e Melhoramento de Processos:** Pentágono Consultoria Empresarial | 2002.
+
+## 📖 Conhecimentos Complementares
+
+- Comunicação e Oratória — Conquer Business School (2023).
+- Gestão de Projetos em TI — UniCV (2020).
+- Web Design Responsivo — Alura (2017).
+- Lógica de Programação — Softblue (2017).
+- Desenvolvimento de Aplicativos Móveis com Integração API REST — Benner (2016).
+- Redes de Computadores — Sergio Yamada Computação (2014).
+- Análise e Melhoramento de Processos — Pentágono Consultoria Empresarial (2002).
 
 ## 🚀 **Projetos e Portfólio Técnico**
 
